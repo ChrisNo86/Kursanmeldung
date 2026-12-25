@@ -1,0 +1,4 @@
+name,leitung,min_klasse,max_klasse,max_plaetze,belegt,anmeldeschluss,aktiv
+Robotik,Frau Albers,5,8,2,0,2027-06-30,true
+Theater,Herr Brandt,5,10,12,0,2027-06-30,true
+Schach,Frau Celik,7,10,6,0,2027-06-30,true
